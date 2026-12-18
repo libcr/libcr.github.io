@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="base" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E2EEFF"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0%" y1="0%" x2="60%" y2="100%">
+      <stop stop-color="#DDEAFD"/>
+      <stop offset="1" stop-color="#97B8E8"/>
+    </linearGradient>
+    <linearGradient id="writer" x1="0%" y1="0%" x2="90%" y2="100%">
+      <stop stop-color="#48B6FF"/>
+      <stop offset=".55" stop-color="#2375F3"/>
+      <stop offset="1" stop-color="#1542BC"/>
+    </linearGradient>
+    <linearGradient id="grid" x1="85%" y1="0%" x2="15%" y2="100%">
+      <stop stop-color="#33DBA3"/>
+      <stop offset=".55" stop-color="#07AD7E"/>
+      <stop offset="1" stop-color="#046852"/>
+    </linearGradient>
+    <linearGradient id="slide" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="#FFBE31"/>
+      <stop offset=".55" stop-color="#FF8D16"/>
+      <stop offset="1" stop-color="#F05716"/>
+    </linearGradient>
+    <linearGradient id="markdown" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop stop-color="#A276FF"/>
+      <stop offset=".55" stop-color="#7945E8"/>
+      <stop offset="1" stop-color="#4922B6"/>
+    </linearGradient>
+    <linearGradient id="fold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#FFFFFF" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".35"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="20" y="20" width="472" height="472" rx="116" fill="url(#edge)"/>
+  <rect x="24" y="24" width="464" height="458" rx="112" fill="url(#base)"/>
+
+  <!-- The four folded corners leave a sparkle in the center. -->
+  <g transform="translate(0 -3)">
+    <path fill="url(#writer)" d="M136 56H210Q248 56 248 94V188C245 220 220 245 188 248H94Q56 248 56 210V136Q56 56 136 56Z"/>
+    <path fill="#1035A1" opacity=".46" d="M188 248V215Q188 188 215 188H248C245 220 220 245 188 248Z"/>
+    <path fill="url(#fold)" d="M188 248V215Q188 188 215 188H248Q202 196 188 248Z"/>
+    <path fill="none" stroke="#FFF" stroke-width="20" stroke-linecap="round"
+          d="M105 109H199M105 149H186M105 189H152"/>
+
+    <path fill="url(#grid)" d="M376 56H302Q264 56 264 94V188C267 220 292 245 324 248H418Q456 248 456 210V136Q456 56 376 56Z"/>
+    <path fill="#004D42" opacity=".46" d="M324 248V215Q324 188 297 188H264C267 220 292 245 324 248Z"/>
+    <path fill="url(#fold)" d="M324 248V215Q324 188 297 188H264Q310 196 324 248Z"/>
+    <path fill="#FFF" fill-rule="evenodd" d="M333 99H409Q424 99 424 114V172Q424 187 409 187H333Q318 187 318 172V114Q318 99 333 99ZM334 115V135H356V115ZM372 115V135H408V115ZM334 151V171H356V151ZM372 151V171H408V151Z"/>
+
+    <path fill="url(#slide)" d="M56 376V302Q56 264 94 264H188C220 267 245 292 248 324V418Q248 456 210 456H136Q56 456 56 376Z"/>
+    <path fill="#BF4E06" opacity=".46" d="M188 264C220 267 245 292 248 324H215Q188 324 188 297Z"/>
+    <path fill="url(#fold)" d="M188 264V297Q188 324 215 324H248Q202 316 188 264Z"/>
+    <path fill="#FFF" d="M141 320A52 52 0 1 0 193 372H141Z"/>
+    <path fill="#FFF5B4" d="M154 307A52 52 0 0 1 206 359H154Z"/>
+
+    <path fill="url(#markdown)" d="M456 376V302Q456 264 418 264H324C292 267 267 292 264 324V418Q264 456 302 456H376Q456 456 456 376Z"/>
+    <path fill="#371083" opacity=".46" d="M324 264C292 267 267 292 264 324H297Q324 324 324 297Z"/>
+    <path fill="url(#fold)" d="M324 264V297Q324 324 297 324H264Q310 316 324 264Z"/>
+    <path fill="#FFF" d="M292 404V336H311L330 362L349 336H368V404H348V369L330 393L312 369V404Z"/>
+    <path fill="#FFDF68" d="M394 332H414V370H430L404 403L378 370H394Z"/>
+  </g>
+</svg>

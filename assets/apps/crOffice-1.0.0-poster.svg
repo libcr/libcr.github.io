@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1080" height="2400" viewBox="0 0 1080 2400" role="img" aria-labelledby="poster-title poster-desc">
+  <title id="poster-title">crOffice 1.0.0 released</title>
+  <desc id="poster-desc">A crOffice release poster showing DOCX, XLSX, PPTX and combined Markdown and PDF document icons around the OOXML standards ISO/IEC 29500 and ECMA-376.</desc>
+  <defs>
+    <linearGradient id="background" x2=".7" y2="1">
+      <stop stop-color="#091423"/><stop offset=".55" stop-color="#050c18"/><stop offset="1" stop-color="#080e1b"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#197e9a" stop-opacity=".37"/><stop offset=".48" stop-color="#145773" stop-opacity=".16"/><stop offset="1" stop-color="#10263e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="core-glow">
+      <stop stop-color="#2eeac6" stop-opacity=".22"/><stop offset="1" stop-color="#15bdc2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2="1" y2=".6">
+      <stop stop-color="#b0fff2"/><stop offset=".45" stop-color="#50ded5"/><stop offset="1" stop-color="#4588e2" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="card" x2="1" y2="1">
+      <stop stop-color="#1c394e"/><stop offset="1" stop-color="#0b192c"/>
+    </linearGradient>
+    <linearGradient id="fade-line">
+      <stop stop-color="#65d6dc" stop-opacity="0"/><stop offset=".5" stop-color="#65d6dc" stop-opacity=".6"/><stop offset="1" stop-color="#65d6dc" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#62afc6" stroke-opacity=".045"/>
+    </pattern>
+    <style>
+      text {font-family:'DejaVu Sans',Arial,sans-serif;fill:#eff8ff}
+      .mono {font-family:'DejaVu Sans Mono',monospace}
+      .label {font-size:18px;letter-spacing:4px;fill:#88a8ba}
+      .caption {font-size:19px;letter-spacing:2px;fill:#9cb6c8}
+      .family {font-size:18px;fill:#9eb1c6;text-anchor:middle}
+      .small {font-size:16px;letter-spacing:2px;fill:#78a4b6}
+    </style>
+  </defs>
+
+  <rect width="1080" height="2400" fill="url(#background)"/>
+  <rect width="1080" height="1955" fill="url(#grid)"/>
+  <ellipse cx="540" cy="440" rx="650" ry="620" fill="url(#halo)"/>
+  <ellipse cx="540" cy="1420" rx="580" ry="510" fill="url(#core-glow)"/>
+  <circle cx="423" cy="936" r="2" fill="#93d9ef" opacity="0.19"/>
+<circle cx="212" cy="1814" r="1.3" fill="#93d9ef" opacity="0.10"/>
+<circle cx="919" cy="1528" r="1.3" fill="#93d9ef" opacity="0.48"/>
+<circle cx="194" cy="1931" r="2" fill="#93d9ef" opacity="0.43"/>
+<circle cx="113" cy="256" r="1" fill="#93d9ef" opacity="0.20"/>
+<circle cx="372" cy="618" r="1" fill="#93d9ef" opacity="0.11"/>
+<circle cx="42" cy="1854" r="1.3" fill="#93d9ef" opacity="0.44"/>
+<circle cx="892" cy="1813" r="1" fill="#93d9ef" opacity="0.29"/>
+<circle cx="872" cy="1750" r="1" fill="#93d9ef" opacity="0.28"/>
+<circle cx="533" cy="695" r="2" fill="#93d9ef" opacity="0.22"/>
+<circle cx="331" cy="873" r="1" fill="#93d9ef" opacity="0.35"/>
+<circle cx="971" cy="1486" r="2" fill="#93d9ef" opacity="0.28"/>
+<circle cx="848" cy="1286" r="2" fill="#93d9ef" opacity="0.41"/>
+<circle cx="941" cy="649" r="1" fill="#93d9ef" opacity="0.19"/>
+<circle cx="507" cy="647" r="1.3" fill="#93d9ef" opacity="0.26"/>
+<circle cx="691" cy="1614" r="1" fill="#93d9ef" opacity="0.37"/>
+<circle cx="628" cy="718" r="2" fill="#93d9ef" opacity="0.44"/>
+<circle cx="602" cy="1144" r="2" fill="#93d9ef" opacity="0.44"/>
+<circle cx="594" cy="1228" r="1.3" fill="#93d9ef" opacity="0.13"/>
+<circle cx="63" cy="599" r="1" fill="#93d9ef" opacity="0.23"/>
+<circle cx="918" cy="1467" r="1" fill="#93d9ef" opacity="0.44"/>
+<circle cx="937" cy="624" r="1.3" fill="#93d9ef" opacity="0.40"/>
+<circle cx="52" cy="1458" r="2" fill="#93d9ef" opacity="0.19"/>
+<circle cx="719" cy="1498" r="1.3" fill="#93d9ef" opacity="0.15"/>
+<circle cx="848" cy="1881" r="1" fill="#93d9ef" opacity="0.36"/>
+<circle cx="203" cy="988" r="1" fill="#93d9ef" opacity="0.20"/>
+<circle cx="299" cy="675" r="1" fill="#93d9ef" opacity="0.28"/>
+<circle cx="387" cy="1368" r="0.8" fill="#93d9ef" opacity="0.19"/>
+<circle cx="455" cy="1183" r="1" fill="#93d9ef" opacity="0.21"/>
+<circle cx="698" cy="1592" r="0.8" fill="#93d9ef" opacity="0.25"/>
+<circle cx="288" cy="1749" r="1" fill="#93d9ef" opacity="0.17"/>
+<circle cx="648" cy="841" r="2" fill="#93d9ef" opacity="0.18"/>
+<circle cx="573" cy="546" r="0.8" fill="#93d9ef" opacity="0.14"/>
+<circle cx="518" cy="1101" r="1" fill="#93d9ef" opacity="0.22"/>
+<circle cx="207" cy="1271" r="1" fill="#93d9ef" opacity="0.32"/>
+<circle cx="587" cy="949" r="1" fill="#93d9ef" opacity="0.48"/>
+<circle cx="623" cy="335" r="2" fill="#93d9ef" opacity="0.16"/>
+<circle cx="932" cy="836" r="1" fill="#93d9ef" opacity="0.46"/>
+<circle cx="103" cy="1291" r="1" fill="#93d9ef" opacity="0.28"/>
+<circle cx="642" cy="1605" r="2" fill="#93d9ef" opacity="0.40"/>
+<circle cx="932" cy="1505" r="1.3" fill="#93d9ef" opacity="0.32"/>
+<circle cx="412" cy="1896" r="0.8" fill="#93d9ef" opacity="0.26"/>
+<circle cx="976" cy="1845" r="1" fill="#93d9ef" opacity="0.40"/>
+<circle cx="873" cy="414" r="0.8" fill="#93d9ef" opacity="0.34"/>
+<circle cx="1039" cy="547" r="1.3" fill="#93d9ef" opacity="0.44"/>
+<circle cx="363" cy="966" r="1" fill="#93d9ef" opacity="0.32"/>
+<circle cx="123" cy="419" r="1.3" fill="#93d9ef" opacity="0.48"/>
+<circle cx="624" cy="1645" r="1.3" fill="#93d9ef" opacity="0.25"/>
+<circle cx="169" cy="1224" r="0.8" fill="#93d9ef" opacity="0.46"/>
+<circle cx="1025" cy="954" r="1" fill="#93d9ef" opacity="0.44"/>
+<circle cx="537" cy="1232" r="0.8" fill="#93d9ef" opacity="0.46"/>
+<circle cx="748" cy="1553" r="1" fill="#93d9ef" opacity="0.30"/>
+<circle cx="721" cy="1727" r="0.8" fill="#93d9ef" opacity="0.45"/>
+<circle cx="935" cy="1771" r="1" fill="#93d9ef" opacity="0.27"/>
+<circle cx="1014" cy="561" r="1" fill="#93d9ef" opacity="0.21"/>
+<circle cx="39" cy="1504" r="2" fill="#93d9ef" opacity="0.24"/>
+<circle cx="677" cy="935" r="0.8" fill="#93d9ef" opacity="0.31"/>
+<circle cx="753" cy="1770" r="1" fill="#93d9ef" opacity="0.21"/>
+<circle cx="384" cy="1846" r="1" fill="#93d9ef" opacity="0.12"/>
+<circle cx="288" cy="1467" r="2" fill="#93d9ef" opacity="0.34"/>
+<circle cx="666" cy="1096" r="0.8" fill="#93d9ef" opacity="0.16"/>
+<circle cx="149" cy="1511" r="1" fill="#93d9ef" opacity="0.23"/>
+<circle cx="822" cy="1728" r="0.8" fill="#93d9ef" opacity="0.11"/>
+<circle cx="858" cy="986" r="1.3" fill="#93d9ef" opacity="0.31"/>
+<circle cx="488" cy="501" r="2" fill="#93d9ef" opacity="0.21"/>
+<circle cx="507" cy="1576" r="1.3" fill="#93d9ef" opacity="0.24"/>
+<circle cx="377" cy="959" r="2" fill="#93d9ef" opacity="0.33"/>
+<circle cx="527" cy="323" r="1" fill="#93d9ef" opacity="0.10"/>
+<circle cx="240" cy="312" r="1.3" fill="#93d9ef" opacity="0.41"/>
+<circle cx="76" cy="1558" r="1" fill="#93d9ef" opacity="0.33"/>
+<circle cx="360" cy="1199" r="0.8" fill="#93d9ef" opacity="0.39"/>
+<circle cx="830" cy="647" r="2" fill="#93d9ef" opacity="0.27"/>
+<circle cx="972" cy="1587" r="1" fill="#93d9ef" opacity="0.15"/>
+<circle cx="280" cy="563" r="1.3" fill="#93d9ef" opacity="0.24"/>
+<circle cx="660" cy="654" r="1.3" fill="#93d9ef" opacity="0.30"/>
+<circle cx="727" cy="601" r="2" fill="#93d9ef" opacity="0.19"/>
+<circle cx="65" cy="962" r="1" fill="#93d9ef" opacity="0.26"/>
+<circle cx="561" cy="1676" r="1.3" fill="#93d9ef" opacity="0.39"/>
+<circle cx="894" cy="1933" r="2" fill="#93d9ef" opacity="0.13"/>
+<circle cx="364" cy="1650" r="1.3" fill="#93d9ef" opacity="0.17"/>
+<circle cx="834" cy="1689" r="1" fill="#93d9ef" opacity="0.35"/>
+<circle cx="367" cy="183" r="1.3" fill="#93d9ef" opacity="0.33"/>
+<circle cx="272" cy="319" r="1.3" fill="#93d9ef" opacity="0.23"/>
+<circle cx="297" cy="762" r="1" fill="#93d9ef" opacity="0.39"/>
+<circle cx="149" cy="1374" r="2" fill="#93d9ef" opacity="0.24"/>
+<circle cx="432" cy="729" r="0.8" fill="#93d9ef" opacity="0.17"/>
+<circle cx="650" cy="1897" r="1" fill="#93d9ef" opacity="0.31"/>
+<circle cx="670" cy="402" r="1.3" fill="#93d9ef" opacity="0.43"/>
+<circle cx="421" cy="773" r="0.8" fill="#93d9ef" opacity="0.31"/>
+<circle cx="344" cy="970" r="2" fill="#93d9ef" opacity="0.14"/>
+<circle cx="979" cy="1707" r="1" fill="#93d9ef" opacity="0.23"/>
+<circle cx="104" cy="704" r="0.8" fill="#93d9ef" opacity="0.36"/>
+<circle cx="238" cy="960" r="1" fill="#93d9ef" opacity="0.26"/>
+<circle cx="87" cy="783" r="1" fill="#93d9ef" opacity="0.39"/>
+<circle cx="385" cy="405" r="1" fill="#93d9ef" opacity="0.18"/>
+<circle cx="690" cy="735" r="1" fill="#93d9ef" opacity="0.14"/>
+<circle cx="1009" cy="621" r="2" fill="#93d9ef" opacity="0.45"/>
+<circle cx="1016" cy="677" r="2" fill="#93d9ef" opacity="0.36"/>
+<circle cx="384" cy="461" r="0.8" fill="#93d9ef" opacity="0.21"/>
+<circle cx="270" cy="1381" r="1.3" fill="#93d9ef" opacity="0.46"/>
+<circle cx="588" cy="659" r="0.8" fill="#93d9ef" opacity="0.25"/>
+<circle cx="331" cy="1419" r="0.8" fill="#93d9ef" opacity="0.36"/>
+<circle cx="488" cy="1728" r="1" fill="#93d9ef" opacity="0.33"/>
+<circle cx="196" cy="546" r="2" fill="#93d9ef" opacity="0.33"/>
+<circle cx="544" cy="637" r="2" fill="#93d9ef" opacity="0.15"/>
+<circle cx="1000" cy="695" r="0.8" fill="#93d9ef" opacity="0.43"/>
+<circle cx="738" cy="1904" r="1" fill="#93d9ef" opacity="0.47"/>
+<circle cx="370" cy="1241" r="0.8" fill="#93d9ef" opacity="0.29"/>
+<circle cx="54" cy="1251" r="0.8" fill="#93d9ef" opacity="0.16"/>
+<circle cx="1040" cy="1528" r="1" fill="#93d9ef" opacity="0.27"/>
+<circle cx="996" cy="1078" r="2" fill="#93d9ef" opacity="0.35"/>
+<circle cx="451" cy="251" r="0.8" fill="#93d9ef" opacity="0.46"/>
+<circle cx="595" cy="1680" r="2" fill="#93d9ef" opacity="0.41"/>
+<circle cx="1025" cy="1182" r="1.3" fill="#93d9ef" opacity="0.47"/>
+<circle cx="952" cy="408" r="1.3" fill="#93d9ef" opacity="0.38"/>
+<circle cx="106" cy="438" r="1" fill="#93d9ef" opacity="0.30"/>
+<circle cx="915" cy="756" r="1" fill="#93d9ef" opacity="0.47"/>
+<circle cx="626" cy="1025" r="0.8" fill="#93d9ef" opacity="0.30"/>
+<circle cx="983" cy="449" r="0.8" fill="#93d9ef" opacity="0.37"/>
+<circle cx="623" cy="1809" r="1" fill="#93d9ef" opacity="0.38"/>
+<circle cx="791" cy="1897" r="1" fill="#93d9ef" opacity="0.15"/>
+<circle cx="92" cy="1615" r="1" fill="#93d9ef" opacity="0.15"/>
+<circle cx="319" cy="266" r="0.8" fill="#93d9ef" opacity="0.37"/>
+<circle cx="770" cy="1033" r="2" fill="#93d9ef" opacity="0.27"/>
+<circle cx="812" cy="250" r="1" fill="#93d9ef" opacity="0.11"/>
+<circle cx="841" cy="930" r="2" fill="#93d9ef" opacity="0.33"/>
+<circle cx="237" cy="322" r="1.3" fill="#93d9ef" opacity="0.22"/>
+<circle cx="717" cy="1285" r="1.3" fill="#93d9ef" opacity="0.28"/>
+<circle cx="591" cy="1473" r="0.8" fill="#93d9ef" opacity="0.46"/>
+<circle cx="270" cy="986" r="0.8" fill="#93d9ef" opacity="0.35"/>
+<circle cx="373" cy="1254" r="0.8" fill="#93d9ef" opacity="0.36"/>
+<circle cx="198" cy="1452" r="1" fill="#93d9ef" opacity="0.46"/>
+<circle cx="979" cy="1186" r="0.8" fill="#93d9ef" opacity="0.46"/>
+<circle cx="242" cy="1449" r="0.8" fill="#93d9ef" opacity="0.31"/>
+<circle cx="587" cy="1821" r="0.8" fill="#93d9ef" opacity="0.30"/>
+<circle cx="36" cy="1726" r="2" fill="#93d9ef" opacity="0.14"/>
+<circle cx="310" cy="369" r="0.8" fill="#93d9ef" opacity="0.11"/>
+<circle cx="818" cy="1040" r="2" fill="#93d9ef" opacity="0.45"/>
+<circle cx="565" cy="509" r="1.3" fill="#93d9ef" opacity="0.25"/>
+<circle cx="1004" cy="1347" r="0.8" fill="#93d9ef" opacity="0.15"/>
+<circle cx="43" cy="935" r="1" fill="#93d9ef" opacity="0.28"/>
+<circle cx="804" cy="366" r="0.8" fill="#93d9ef" opacity="0.43"/>
+<circle cx="610" cy="688" r="2" fill="#93d9ef" opacity="0.32"/>
+<circle cx="634" cy="1661" r="0.8" fill="#93d9ef" opacity="0.30"/>
+<circle cx="964" cy="691" r="1.3" fill="#93d9ef" opacity="0.26"/>
+<path d="M24 930 V1297 L124 1397 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="24" cy="1297" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M46 930 V1372 L146 1472 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="46" cy="1372" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M68 930 V1357 L168 1457 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="68" cy="1357" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M90 930 V1224 L190 1324 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="90" cy="1224" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M112 930 V1212 L212 1312 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="112" cy="1212" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M134 930 V1091 L234 1191 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="134" cy="1091" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M156 930 V1114 L256 1214 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="156" cy="1114" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M178 930 V1279 L278 1379 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="178" cy="1279" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M1056 930 V1505 L956 1605 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="1056" cy="1505" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M1034 930 V1289 L934 1389 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="1034" cy="1289" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M1012 930 V1202 L912 1302 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="1012" cy="1202" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M990 930 V1114 L890 1214 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="990" cy="1114" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M968 930 V1364 L868 1464 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="968" cy="1364" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M946 930 V1520 L846 1620 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="946" cy="1520" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M924 930 V1290 L824 1390 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="924" cy="1290" r="2.5" fill="#6df0e1" opacity=".55"/>
+<path d="M902 930 V1170 L802 1270 V1810" fill="none" stroke="#5ce0e6" stroke-opacity=".09"/>
+<circle cx="902" cy="1170" r="2.5" fill="#6df0e1" opacity=".55"/>
+
+  <!-- Release identity -->
+  <path d="M76 102h25m-25 0v25M1004 102h-25m25 0v25" fill="none" stroke="#4c798e"/>
+  <text x="112" y="120" font-size="26" font-weight="700" letter-spacing="1">libcr<tspan font-weight="400" fill="#7794a9"> / </tspan></text>
+  <text x="217" y="119" class="label" font-size="16">APP COLLECTION</text>
+  <circle cx="802" cy="112" r="4" fill="#78e8ca"/>
+  <text x="969" y="119" text-anchor="end" class="mono small">RELEASE 1.0.0</text>
+
+  <!-- Orbital geometry frames the original vector app icon. -->
+  <g fill="none" stroke="#74c9df">
+    <circle cx="540" cy="445" r="241" stroke-opacity=".10"/>
+    <circle cx="540" cy="445" r="273" stroke-opacity=".08" stroke-dasharray="2 13"/>
+    <path d="M320 347A241 241 0 0 1 454 220M761 542A241 241 0 0 1 626 670" stroke-opacity=".5"/>
+    <ellipse cx="540" cy="453" rx="375" ry="102" transform="rotate(-23 540 453)" stroke-opacity=".16"/>
+  </g>
+  <circle cx="224" cy="588" r="4" fill="#86f8da"/>
+  <circle cx="856" cy="318" r="3" fill="#88b7ff"/>
+  <svg xmlns="http://www.w3.org/2000/svg" width="380" height="380" viewBox="0 0 512 512" x="350" y="257">
+  <defs>
+    <linearGradient id="croffice-base" x1="25%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="#FFFFFF" />
+      <stop offset="1" stop-color="#E2EEFF" />
+    </linearGradient>
+    <linearGradient id="croffice-edge" x1="0%" y1="0%" x2="60%" y2="100%">
+      <stop stop-color="#DDEAFD" />
+      <stop offset="1" stop-color="#97B8E8" />
+    </linearGradient>
+    <linearGradient id="croffice-writer" x1="0%" y1="0%" x2="90%" y2="100%">
+      <stop stop-color="#48B6FF" />
+      <stop offset=".55" stop-color="#2375F3" />
+      <stop offset="1" stop-color="#1542BC" />
+    </linearGradient>
+    <linearGradient id="croffice-grid" x1="85%" y1="0%" x2="15%" y2="100%">
+      <stop stop-color="#33DBA3" />
+      <stop offset=".55" stop-color="#07AD7E" />
+      <stop offset="1" stop-color="#046852" />
+    </linearGradient>
+    <linearGradient id="croffice-slide" x1="0%" y1="0%" x2="75%" y2="100%">
+      <stop stop-color="#FFBE31" />
+      <stop offset=".55" stop-color="#FF8D16" />
+      <stop offset="1" stop-color="#F05716" />
+    </linearGradient>
+    <linearGradient id="croffice-markdown" x1="0%" y1="0%" x2="85%" y2="100%">
+      <stop stop-color="#A276FF" />
+      <stop offset=".55" stop-color="#7945E8" />
+      <stop offset="1" stop-color="#4922B6" />
+    </linearGradient>
+    <linearGradient id="croffice-fold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop stop-color="#FFFFFF" stop-opacity=".88" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".35" />
+    </linearGradient>
+  </defs>
+
+  <rect x="20" y="20" width="472" height="472" rx="116" fill="url(#croffice-edge)" />
+  <rect x="24" y="24" width="464" height="458" rx="112" fill="url(#croffice-base)" />
+
+
+  <g transform="translate(0 -3)">
+    <path fill="url(#croffice-writer)" d="M136 56H210Q248 56 248 94V188C245 220 220 245 188 248H94Q56 248 56 210V136Q56 56 136 56Z" />
+    <path fill="#1035A1" opacity=".46" d="M188 248V215Q188 188 215 188H248C245 220 220 245 188 248Z" />
+    <path fill="url(#croffice-fold)" d="M188 248V215Q188 188 215 188H248Q202 196 188 248Z" />
+    <path fill="none" stroke="#FFF" stroke-width="20" stroke-linecap="round" d="M105 109H199M105 149H186M105 189H152" />
+
+    <path fill="url(#croffice-grid)" d="M376 56H302Q264 56 264 94V188C267 220 292 245 324 248H418Q456 248 456 210V136Q456 56 376 56Z" />
+    <path fill="#004D42" opacity=".46" d="M324 248V215Q324 188 297 188H264C267 220 292 245 324 248Z" />
+    <path fill="url(#croffice-fold)" d="M324 248V215Q324 188 297 188H264Q310 196 324 248Z" />
+    <path fill="#FFF" fill-rule="evenodd" d="M333 99H409Q424 99 424 114V172Q424 187 409 187H333Q318 187 318 172V114Q318 99 333 99ZM334 115V135H356V115ZM372 115V135H408V115ZM334 151V171H356V151ZM372 151V171H408V151Z" />
+
+    <path fill="url(#croffice-slide)" d="M56 376V302Q56 264 94 264H188C220 267 245 292 248 324V418Q248 456 210 456H136Q56 456 56 376Z" />
+    <path fill="#BF4E06" opacity=".46" d="M188 264C220 267 245 292 248 324H215Q188 324 188 297Z" />
+    <path fill="url(#croffice-fold)" d="M188 264V297Q188 324 215 324H248Q202 316 188 264Z" />
+    <path fill="#FFF" d="M141 320A52 52 0 1 0 193 372H141Z" />
+    <path fill="#FFF5B4" d="M154 307A52 52 0 0 1 206 359H154Z" />
+
+    <path fill="url(#croffice-markdown)" d="M456 376V302Q456 264 418 264H324C292 267 267 292 264 324V418Q264 456 302 456H376Q456 456 456 376Z" />
+    <path fill="#371083" opacity=".46" d="M324 264C292 267 267 292 264 324H297Q324 324 324 297Z" />
+    <path fill="url(#croffice-fold)" d="M324 264V297Q324 324 297 324H264Q310 316 324 264Z" />
+    <path fill="#FFF" d="M292 404V336H311L330 362L349 336H368V404H348V369L330 393L312 369V404Z" />
+    <path fill="#FFDF68" d="M394 332H414V370H430L404 403L378 370H394Z" />
+  </g>
+</svg>
+  <g id="chromium-superscript" opacity=".288" aria-label="Chromium">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" x="681" y="248" width="80" height="80"><g clip-path="url(#chromium-badge-a)"><path d="M128 191.995c35.346 0 64-28.654 64-64 0-35.347-28.654-64-64-64-35.346 0-64 28.654-64 64 0 35.346 28.654 64 64 64Z" fill="#fff" /><path d="M96.01 183.41a63.681 63.681 0 0 1-23.42-23.43l-.007.004-55.425-96a128.027 128.027 0 0 0 110.841 192.018l55.436-96.018a63.985 63.985 0 0 1-16.465 18.775 64.007 64.007 0 0 1-70.96 4.651Z" fill="#669DF6" /><path d="M191.991 127.984a63.683 63.683 0 0 1-8.581 31.996l.007.004-55.426 96a128.029 128.029 0 0 0 110.872-192H127.991a64 64 0 0 1 64 64Z" fill="#AECBFA" /><path d="M128 180c28.719 0 52-23.281 52-52s-23.281-52-52-52-52 23.281-52 52 23.281 52 52 52Z" fill="#1A73E8" /><path d="M95.99 72.59a63.684 63.684 0 0 1 32.001-8.566v-.008h110.851A128.035 128.035 0 0 0 127.991.026 128.028 128.028 0 0 0 17.13 63.999l55.436 96.018a64.003 64.003 0 0 1 4.65-70.961A64 64 0 0 1 95.991 72.59Z" fill="#1967D2" /></g><defs><clipPath id="chromium-badge-a"><path fill="#fff" d="M0 0h256v256H0z" /></clipPath></defs></svg>
+  </g>
+  <text x="540" y="778" text-anchor="middle" font-size="132" font-weight="700" letter-spacing="-7">crOffice</text>
+  <text id="release-version" x="540" y="868" text-anchor="middle" font-size="54" letter-spacing="-1"><tspan fill="#7cf4dc">1.0.0</tspan><tspan dx="16" fill="#c8d8e7">released</tspan></text>
+  <text x="540" y="938" text-anchor="middle" font-size="27" fill="#94afc4">Five document formats. Standards in focus.</text>
+
+  <!-- Three Office Open XML document formats map to their published standards. -->
+  <g fill="none" stroke-linejoin="round">
+    <path d="M100 1352H298M782 1352H980M145 1430L298 1510M935 1430L782 1510" stroke="#64e7d4" stroke-opacity=".3"/>
+    <path d="M125 1375H955M125 1460H955" stroke="#67a7c0" stroke-opacity=".1" stroke-dasharray="4 12"/>
+  </g>
+
+  <g transform="translate(102 1096)">
+    <rect width="184" height="136" rx="18" fill="url(#card)" stroke="#466f88" stroke-opacity=".5"/>
+    <path d="M69 24h31l13 13v43H69Z" fill="none" stroke="#8ab4f8" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M100 24v14h13M75 58l8-15 8 15M79 52h9M96 47h10M96 56h10" fill="none" stroke="#8ab4f8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="92" y="108" text-anchor="middle" class="caption">DOCX</text>
+  </g>
+  <g transform="translate(792 1096)">
+    <rect width="184" height="136" rx="18" fill="url(#card)" stroke="#466f88" stroke-opacity=".5"/>
+    <path d="M69 24h31l13 13v43H69Z" fill="none" stroke="#7ee9da" stroke-width="2.4" stroke-linejoin="round"/>
+    <path d="M100 24v14h13M76 48h28M76 57h28M76 66h28M85 43v29M96 43v29" stroke="#7ee9da" stroke-width="1.9" stroke-linecap="round"/>
+    <text x="92" y="108" text-anchor="middle" class="caption">XLSX</text>
+  </g>
+
+  <rect x="298" y="1118" width="484" height="492" rx="24" fill="#0b1b2d" stroke="url(#edge)" stroke-width="2"/>
+  <path d="M322 1148h130" stroke="#7ee9da" stroke-opacity=".65" stroke-width="2"/>
+  <circle cx="746" cy="1148" r="3" fill="#78e8ca"/><circle cx="760" cy="1148" r="3" fill="#78e8ca" opacity=".4"/>
+  <text x="540" y="1181" text-anchor="middle" class="mono" font-size="14" letter-spacing="2" style="fill:#a9c5d7">DOCUMENT STANDARDS</text>
+  <text x="540" y="1262" text-anchor="middle" font-size="57" font-weight="700" letter-spacing="2" style="fill:#eff8ff">OOXML</text>
+  <text x="540" y="1292" text-anchor="middle" class="mono" font-size="13" letter-spacing="2" style="fill:#7ee9da">OFFICE OPEN XML</text>
+
+  <g transform="translate(324 1320)">
+    <rect width="432" height="64" rx="13" fill="#10253a" stroke="#5e9ce8" stroke-opacity=".62"/>
+    <circle cx="34" cy="32" r="15" fill="#4285f4" fill-opacity=".18" stroke="#71aaff" stroke-opacity=".65"/>
+    <path d="M27 27h14M27 32h14M27 37h14" stroke="#9fc5ff" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="62" y="39" font-size="20" font-weight="600">ISO/IEC 29500</text>
+    <text x="407" y="38" text-anchor="end" class="mono" font-size="10" style="fill:#9eb8cb">OOXML</text>
+  </g>
+  <g transform="translate(324 1400)">
+    <rect width="432" height="64" rx="13" fill="#10253a" stroke="#65c995" stroke-opacity=".62"/>
+    <circle cx="34" cy="32" r="15" fill="#34a853" fill-opacity=".18" stroke="#82d9a4" stroke-opacity=".65"/>
+    <path d="M27 25h14v14H27ZM31 29h6M31 33h6M31 37h6" fill="none" stroke="#8be0b0" stroke-width="1.5"/>
+    <text x="62" y="39" font-size="20" font-weight="600">ECMA-376</text>
+    <text x="407" y="38" text-anchor="end" class="mono" font-size="10" style="fill:#9eb8cb">OOXML</text>
+  </g>
+  <rect x="324" y="1482" width="432" height="49" rx="12" fill="#122c40" stroke="#7ee9da" stroke-opacity=".44"/>
+  <text x="540" y="1513" text-anchor="middle" class="mono" font-size="13" letter-spacing="1.5" style="fill:#8cead7">ECMA-376 PART 2  ·  OPC PACKAGE</text>
+  <path d="M355 1552h370" stroke="#426277" stroke-opacity=".65"/>
+  <circle cx="355" cy="1552" r="3" fill="#7ee9da"/><circle cx="725" cy="1552" r="3" fill="#7ee9da"/>
+  <text x="540" y="1582" text-anchor="middle" class="mono" font-size="11" letter-spacing="1" style="fill:#9ab4c7">STRICT + TRANSITIONAL NAMESPACE RECOGNITION</text>
+
+  <g transform="translate(102 1530)">
+    <rect width="184" height="136" rx="18" fill="url(#card)" stroke="#466f88" stroke-opacity=".5"/>
+    <rect x="61" y="27" width="62" height="48" rx="4" fill="none" stroke="#eac576" stroke-width="2.2"/>
+    <path d="M69 66h46M69 58h18M94 36l19 11-19 11Z" fill="none" stroke="#eac576" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="92" y="108" text-anchor="middle" class="caption">PPTX</text>
+  </g>
+  <g transform="translate(792 1530)">
+    <rect width="184" height="136" rx="18" fill="url(#card)" stroke="#466f88" stroke-opacity=".5"/>
+    <g fill="none" stroke="#87b6ff" stroke-width="2.2" stroke-linejoin="round">
+      <path d="M55 32h28l10 10v35H55Z"/><path d="M83 32v11h10M62 54h16"/>
+      <path d="M90 27h29l10 10v40H90"/><path d="M119 27v11h10M98 53h23M98 61h23M98 69h16"/>
+    </g>
+    <text x="92" y="108" text-anchor="middle" class="caption" style="font-size:16px;letter-spacing:1px">MD  ·  PDF</text>
+  </g>
+
+  <text x="540" y="1718" text-anchor="middle" class="mono" font-size="13" style="fill:#9ab4c7">Feature coverage varies by format.</text>
+
+  <text x="540" y="1818" text-anchor="middle" font-size="33" font-weight="500" letter-spacing="-1">One open standard family. Three document formats.</text>
+  <g class="mono" font-size="17" letter-spacing="1.5" fill="#829bad">
+    <text x="540" y="1872" text-anchor="middle" xml:space="preserve">Windows<tspan fill="#476175">  /  </tspan>macOS<tspan fill="#476175">  /  </tspan>Linux</text>
+  </g>
+
+  <!-- Embedded family icons: no raster images or external dependencies. -->
+  <path d="M90 1920H990" stroke="url(#fade-line)"/>
+  <text x="540" y="1972" text-anchor="middle" font-size="24" letter-spacing="1" style="fill:#8ab4f8">https://libcr.github.io/</text>
+  <text x="540" y="2022" text-anchor="middle" font-size="18" letter-spacing="2" style="fill:#4285F4">THE libcr FAMILY BUILT WITH C++ and chromium</text>
+  <svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 256 256" role="img" aria-labelledby="crScrcpy-title crScrcpy-desc" x="142.0" y="2072">
+  <title id="crScrcpy-title">crScrcpy application icon</title>
+  <desc id="crScrcpy-desc">A futuristic rounded-square icon with a Chrome-inspired red, yellow and green gradient border and a blue Android robot.</desc>
+
+  <defs>
+
+    <linearGradient id="crScrcpy-chromeRedYellow" x1="32" y1="18" x2="228" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A50E0E" />
+      <stop offset="0.28" stop-color="#EA4335" />
+      <stop offset="0.72" stop-color="#FBBC04" />
+      <stop offset="1" stop-color="#FDE293" />
+    </linearGradient>
+    <linearGradient id="crScrcpy-chromeYellowGreen" x1="230" y1="62" x2="176" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE293" />
+      <stop offset="0.22" stop-color="#FBBC04" />
+      <stop offset="0.68" stop-color="#34A853" />
+      <stop offset="1" stop-color="#188038" />
+    </linearGradient>
+    <linearGradient id="crScrcpy-chromeGreenRed" x1="176" y1="236" x2="26" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#188038" />
+      <stop offset="0.34" stop-color="#34A853" />
+      <stop offset="0.76" stop-color="#EA4335" />
+      <stop offset="1" stop-color="#A50E0E" />
+    </linearGradient>
+
+
+    <radialGradient id="crScrcpy-panel" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#163B70" />
+      <stop offset="0.5" stop-color="#0B2143" />
+      <stop offset="1" stop-color="#061426" />
+    </radialGradient>
+    <linearGradient id="crScrcpy-blueR" x1="82" y1="72" x2="174" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#AECBFA" />
+      <stop offset="0.3" stop-color="#6EA8FE" />
+      <stop offset="0.68" stop-color="#4285F4" />
+      <stop offset="1" stop-color="#174EA6" />
+    </linearGradient>
+    <linearGradient id="crScrcpy-blueEdge" x1="93" y1="84" x2="165" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8F0FE" stop-opacity="0.9" />
+      <stop offset="0.55" stop-color="#8AB4F8" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#4285F4" stop-opacity="0" />
+    </linearGradient>
+
+  </defs>
+
+
+  <path d="M56 22 H200 Q234 22 234 56 V200 Q234 234 200 234 H56 Q22 234 22 200 V56 Q22 22 56 22 Z" fill="url(#crScrcpy-panel)" />
+
+
+  <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 18 H200 Q238 18 238 56 V128" stroke="url(#crScrcpy-chromeRedYellow)" />
+    <path d="M238 128 V200 Q238 238 200 238 H56 Q18 238 18 200 V128" stroke="url(#crScrcpy-chromeYellowGreen)" />
+    <path d="M18 128 V56 Q18 18 56 18" stroke="url(#crScrcpy-chromeGreenRed)" />
+  </g>
+
+
+  <g fill="none" stroke="#8AB4F8" stroke-width="2" stroke-linecap="round" opacity="0.28">
+    <path d="M43 90 H64 L76 102" />
+    <path d="M42 166 H64 L76 154" />
+    <path d="M180 80 H198 L211 67" />
+    <path d="M180 176 H198 L211 189" />
+  </g>
+  <g fill="#8AB4F8" opacity="0.7">
+    <circle cx="43" cy="90" r="3" />
+    <circle cx="42" cy="166" r="3" />
+    <circle cx="211" cy="67" r="3" />
+    <circle cx="211" cy="189" r="3" />
+  </g>
+
+
+  <g stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M100 83 L89 66 M156 83 L167 66" fill="none" stroke="#0B57D0" stroke-width="11" opacity="0.28" />
+    <path d="M100 83 L89 66 M156 83 L167 66" fill="none" stroke="url(#crScrcpy-blueR)" stroke-width="6" />
+
+
+    <path d="M78 119 C79 92 99 76 128 76 C157 76 177 92 178 119 Z" fill="#0B57D0" opacity="0.3" />
+    <path d="M84 116 C85 94 102 82 128 82 C154 82 171 94 172 116 Z" fill="url(#crScrcpy-blueR)" stroke="#8AB4F8" stroke-width="2" />
+
+
+    <circle cx="107" cy="101" r="5" fill="#071A33" />
+    <circle cx="149" cy="101" r="5" fill="#071A33" />
+    <circle cx="105.5" cy="99.5" r="1.5" fill="#E8F0FE" opacity="0.9" />
+    <circle cx="147.5" cy="99.5" r="1.5" fill="#E8F0FE" opacity="0.9" />
+
+
+    <rect x="80" y="122" width="96" height="65" rx="11" fill="#0B57D0" opacity="0.3" />
+    <rect x="84" y="122" width="88" height="60" rx="9" fill="url(#crScrcpy-blueR)" stroke="#8AB4F8" stroke-width="2" />
+    <rect x="62" y="126" width="14" height="50" rx="7" fill="url(#crScrcpy-blueR)" stroke="#8AB4F8" stroke-width="2" />
+    <rect x="180" y="126" width="14" height="50" rx="7" fill="url(#crScrcpy-blueR)" stroke="#8AB4F8" stroke-width="2" />
+
+
+    <rect x="96" y="176" width="17" height="27" rx="8.5" fill="url(#crScrcpy-blueR)" stroke="#8AB4F8" stroke-width="2" />
+    <rect x="143" y="176" width="17" height="27" rx="8.5" fill="url(#crScrcpy-blueR)" stroke="#8AB4F8" stroke-width="2" />
+
+
+    <path d="M105 151 H121 L128 144 L135 151 H151" fill="none" stroke="#D2E3FC" stroke-width="3" opacity="0.7" />
+    <circle cx="128" cy="144" r="3.5" fill="#D2E3FC" opacity="0.9" />
+  </g>
+</svg>
+<text x="180.0" y="2174" class="family">crScrcpy</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 256 256" role="img" aria-labelledby="crShare-title crShare-desc" x="322.0" y="2072">
+  <title id="crShare-title">crShare application icon</title>
+  <desc id="crShare-desc">A futuristic rounded-square icon with a Chrome-inspired red, yellow and green gradient border and a blue share symbol.</desc>
+
+  <defs>
+
+    <linearGradient id="crShare-chromeRedYellow" x1="32" y1="18" x2="228" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A50E0E" />
+      <stop offset="0.28" stop-color="#EA4335" />
+      <stop offset="0.72" stop-color="#FBBC04" />
+      <stop offset="1" stop-color="#FDE293" />
+    </linearGradient>
+    <linearGradient id="crShare-chromeYellowGreen" x1="230" y1="62" x2="176" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE293" />
+      <stop offset="0.22" stop-color="#FBBC04" />
+      <stop offset="0.68" stop-color="#34A853" />
+      <stop offset="1" stop-color="#188038" />
+    </linearGradient>
+    <linearGradient id="crShare-chromeGreenRed" x1="176" y1="236" x2="26" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#188038" />
+      <stop offset="0.34" stop-color="#34A853" />
+      <stop offset="0.76" stop-color="#EA4335" />
+      <stop offset="1" stop-color="#A50E0E" />
+    </linearGradient>
+
+
+    <radialGradient id="crShare-panel" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#163B70" />
+      <stop offset="0.5" stop-color="#0B2143" />
+      <stop offset="1" stop-color="#061426" />
+    </radialGradient>
+    <linearGradient id="crShare-blueR" x1="82" y1="72" x2="174" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#AECBFA" />
+      <stop offset="0.3" stop-color="#6EA8FE" />
+      <stop offset="0.68" stop-color="#4285F4" />
+      <stop offset="1" stop-color="#174EA6" />
+    </linearGradient>
+    <linearGradient id="crShare-blueEdge" x1="93" y1="84" x2="165" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8F0FE" stop-opacity="0.9" />
+      <stop offset="0.55" stop-color="#8AB4F8" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#4285F4" stop-opacity="0" />
+    </linearGradient>
+
+  </defs>
+
+
+  <path d="M56 22 H200 Q234 22 234 56 V200 Q234 234 200 234 H56 Q22 234 22 200 V56 Q22 22 56 22 Z" fill="url(#crShare-panel)" />
+
+
+  <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 18 H200 Q238 18 238 56 V128" stroke="url(#crShare-chromeRedYellow)" />
+    <path d="M238 128 V200 Q238 238 200 238 H56 Q18 238 18 200 V128" stroke="url(#crShare-chromeYellowGreen)" />
+    <path d="M18 128 V56 Q18 18 56 18" stroke="url(#crShare-chromeGreenRed)" />
+  </g>
+
+
+  <g fill="none" stroke="#8AB4F8" stroke-width="2" stroke-linecap="round" opacity="0.28">
+    <path d="M43 90 H64 L76 102" />
+    <path d="M42 166 H64 L76 154" />
+    <path d="M180 80 H198 L211 67" />
+    <path d="M180 176 H198 L211 189" />
+  </g>
+  <g fill="#8AB4F8" opacity="0.7">
+    <circle cx="43" cy="90" r="3" />
+    <circle cx="42" cy="166" r="3" />
+    <circle cx="211" cy="67" r="3" />
+    <circle cx="211" cy="189" r="3" />
+  </g>
+
+
+  <g id="crShare-share-symbol" stroke-linecap="round" stroke-linejoin="round">
+
+    <path d="M101 118 L147 92 M101 138 L147 164" fill="none" stroke="#0B57D0" stroke-width="20" opacity="0.25" />
+
+
+    <path d="M101 118 L147 92 M101 138 L147 164" fill="none" stroke="url(#crShare-blueR)" stroke-width="12" />
+    <path d="M105 116 L147 93 M105 140 L147 163" fill="none" stroke="#AECBFA" stroke-width="3" opacity="0.58" />
+
+
+    <circle cx="88" cy="128" r="27" fill="#0B57D0" opacity="0.28" />
+    <circle cx="88" cy="128" r="21" fill="url(#crShare-blueR)" stroke="#8AB4F8" stroke-width="3" />
+
+
+    <circle cx="166" cy="82" r="27" fill="#0B57D0" opacity="0.28" />
+    <circle cx="166" cy="82" r="21" fill="url(#crShare-blueR)" stroke="#8AB4F8" stroke-width="3" />
+
+
+    <circle cx="166" cy="174" r="27" fill="#0B57D0" opacity="0.28" />
+    <circle cx="166" cy="174" r="21" fill="url(#crShare-blueR)" stroke="#8AB4F8" stroke-width="3" />
+
+
+    <g fill="#E8F0FE" opacity="0.72">
+      <circle cx="81" cy="121" r="5" />
+      <circle cx="159" cy="75" r="5" />
+      <circle cx="159" cy="167" r="5" />
+    </g>
+  </g>
+</svg>
+<text x="360.0" y="2174" class="family">crShare</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 128 128" x="502.0" y="2072">
+
+  <defs>
+    <linearGradient id="crPDF-chromeGradient" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EA4335" />
+      <stop offset="0.38" stop-color="#FBBC05" />
+      <stop offset="0.7" stop-color="#34A853" />
+      <stop offset="1" stop-color="#EA4335" />
+    </linearGradient>
+  </defs>
+
+
+  <rect x="5" y="5" width="118" height="118" rx="18" fill="none" stroke="url(#crPDF-chromeGradient)" stroke-width="5" />
+
+
+  <path fill="#4285F4" transform="translate(-0.682 3.859)" d="m 23.592017,45.757 c 0,-2.17 0.434,-3.41 3.72,-3.41 3.596,0 7.75,1.488 7.75,9.052 0,6.448 -3.286,9.176 -8.37,9.176 -0.93,0 -2.232,-0.062 -3.1,-0.186 z m -7.564,29.078 c 0,2.356 -0.93,3.1 -3.41,3.41 l -0.868,0.124 c -0.248,0.062 -0.496,0.186 -0.496,0.558 v 1.426 l 0.124,0.124 c 2.294,-0.062 6.076,-0.124 8.432,-0.124 2.356,0 6.758,0.062 9.052,0.124 l 0.124,-0.124 v -1.426 c 0,-0.372 -0.124,-0.496 -0.496,-0.558 l -1.178,-0.124 c -2.48,-0.248 -3.72,-1.054 -3.72,-3.41 V 62.869 c 0.868,0.124 1.922,0.186 3.41,0.186 12.214,0 15.934,-6.758 15.934,-12.71 0,-3.968 -2.666,-10.54 -15.128,-10.54 -5.022,0 -12.772,0.434 -16.43,0.434 l -0.124,0.124 v 1.488 c 0,0.248 0.186,0.496 0.682,0.496 l 1.984,0.124 c 1.364,0.062 2.108,0.992 2.108,3.162 z m 41.461911,0.868 V 44.951 c 0,-1.984 1.612,-2.17 3.844,-2.17 12.214,0 16.492,10.602 16.492,19.964 0,12.152 -7.006,15.128 -14.942,15.128 -4.836,0 -5.394,-0.372 -5.394,-2.17 z m -12.214,4.65 h 19.468 c 9.238,0 21.266,-3.906 21.266,-19.158 0,-11.47 -9.796,-20.894 -22.382,-20.894 h -18.352 l -0.124,0.124 v 1.426 c 0,0.31 0.248,0.496 0.496,0.496 h 0.868 c 2.48,0 3.41,0.744 3.41,2.728 v 30.504 c 0,1.984 -0.93,2.728 -3.41,2.728 h -0.868 c -0.248,0 -0.496,0.186 -0.496,0.558 v 1.364 z M 100.12996,75.641 V 60.327 h 7.006 c 1.55,0 1.798,1.86 2.17,4.402 0,0.248 0.372,0.62 0.992,0.62 h 1.302 l 0.372,-0.558 c -0.124,-1.054 -0.434,-3.472 -0.434,-5.766 0,-2.232 0.31,-4.774 0.434,-5.766 l -0.372,-0.62 h -1.302 c -0.62,0 -0.992,0.434 -0.992,0.682 -0.372,2.48 -0.62,4.402 -2.17,4.402 h -7.006 V 44.951 c 0,-1.302 0.31,-1.798 0.868,-1.798 h 8.06 c 4.154,0 5.704,4.588 6.572,7.75 l 2.48,-0.558 c -0.62,-3.162 -1.054,-6.448 -1.302,-10.044 H 87.977957 l -0.186,0.124 v 1.426 c 0,0.31 0.248,0.496 0.496,0.496 h 0.868 c 2.48,0 3.41,0.744 3.41,2.728 v 30.566 c 0,1.984 -0.93,2.728 -3.41,2.728 h -0.868 c -0.248,0 -0.496,0.186 -0.496,0.558 v 1.426 l 0.124,0.124 c 0,0 6.014,-0.124 8.432,-0.124 2.232,0 8.432003,0.124 8.432003,0.124 l 0.124,-0.124 v -1.426 c 0,-0.372 -0.186,-0.558 -0.496,-0.558 h -0.868 c -2.542,0 -3.41,-0.992 -3.41,-2.728 z" />
+</svg>
+<text x="540.0" y="2174" class="family">crPDF</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 512 512" fill="none" x="682.0" y="2072">
+  <title>crDesk — Remote Control</title>
+  <desc>A large blue desktop outline with a transparent screen, three diagonal reflection strokes, and a remote cursor filled with a smooth red, yellow and green gradient.</desc>
+  <defs>
+    <linearGradient id="crDesk-signal" x1="44" y1="76" x2="468" y2="438" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B9AFF" /><stop offset="0.45" stop-color="#4285F4" /><stop offset="1" stop-color="#0284C7" />
+    </linearGradient>
+    <linearGradient id="crDesk-chromeFrame" x1="44" y1="76" x2="468" y2="372" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EA4335" />
+      <stop offset="0.48" stop-color="#FBBC05" />
+      <stop offset="1" stop-color="#34A853" />
+    </linearGradient>
+    <linearGradient id="crDesk-pointerGloss" x1="330" y1="286" x2="445" y2="428" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#46505D" />
+      <stop offset="0.3" stop-color="#202833" />
+      <stop offset="1" stop-color="#080B10" />
+    </linearGradient>
+    <linearGradient id="crDesk-reflection" x1="174" y1="168" x2="336" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8EC5FF" /><stop offset="1" stop-color="#4285F4" />
+    </linearGradient>
+    <linearGradient id="crDesk-pointerFill" x1="330" y1="286" x2="430" y2="427" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#EA4335" />
+      <stop offset="0.48" stop-color="#FBBC05" />
+      <stop offset="1" stop-color="#34A853" />
+    </linearGradient>
+  </defs>
+
+  <path d="M256 372V431M194 438H318" stroke="url(#crDesk-chromeFrame)" stroke-width="22" stroke-linecap="round" />
+  <rect x="44" y="76" width="424" height="296" rx="28" fill="none" stroke="url(#crDesk-chromeFrame)" stroke-width="24" />
+
+  <path d="M174 248L210 185M224 280L288 168M300 248L336 185" stroke="url(#crDesk-reflection)" stroke-width="16" stroke-linecap="round" opacity="0.8" />
+
+  <path d="M330 286L354 414L382 385L411 426Q415 433 422 428L443 413Q450 409 445 402L408 353L451 339Z" fill="url(#crDesk-pointerGloss)" stroke="#EEF8FF" stroke-width="6" stroke-linejoin="round" />
+  <path d="M338 300L357 397L379 374" fill="none" stroke="#E7EDF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.4" />
+</svg>
+<text x="720.0" y="2174" class="family">crDesk</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 256 256" role="img" aria-labelledby="crRequest-title crRequest-desc" x="862.0" y="2072">
+  <title id="crRequest-title">crRequest application icon</title>
+  <desc id="crRequest-desc">A futuristic rounded-square icon with a Chrome-inspired red, yellow and green gradient border and a blue letter R.</desc>
+
+  <defs>
+
+    <linearGradient id="crRequest-chromeRedYellow" x1="32" y1="18" x2="228" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A50E0E" />
+      <stop offset="0.28" stop-color="#EA4335" />
+      <stop offset="0.72" stop-color="#FBBC04" />
+      <stop offset="1" stop-color="#FDE293" />
+    </linearGradient>
+    <linearGradient id="crRequest-chromeYellowGreen" x1="230" y1="62" x2="176" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FDE293" />
+      <stop offset="0.22" stop-color="#FBBC04" />
+      <stop offset="0.68" stop-color="#34A853" />
+      <stop offset="1" stop-color="#188038" />
+    </linearGradient>
+    <linearGradient id="crRequest-chromeGreenRed" x1="176" y1="236" x2="26" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#188038" />
+      <stop offset="0.34" stop-color="#34A853" />
+      <stop offset="0.76" stop-color="#EA4335" />
+      <stop offset="1" stop-color="#A50E0E" />
+    </linearGradient>
+
+
+    <radialGradient id="crRequest-panel" cx="50%" cy="40%" r="72%">
+      <stop offset="0" stop-color="#163B70" />
+      <stop offset="0.5" stop-color="#0B2143" />
+      <stop offset="1" stop-color="#061426" />
+    </radialGradient>
+    <linearGradient id="crRequest-blueR" x1="82" y1="72" x2="174" y2="188" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#AECBFA" />
+      <stop offset="0.3" stop-color="#6EA8FE" />
+      <stop offset="0.68" stop-color="#4285F4" />
+      <stop offset="1" stop-color="#174EA6" />
+    </linearGradient>
+    <linearGradient id="crRequest-blueEdge" x1="93" y1="84" x2="165" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8F0FE" stop-opacity="0.9" />
+      <stop offset="0.55" stop-color="#8AB4F8" stop-opacity="0.18" />
+      <stop offset="1" stop-color="#4285F4" stop-opacity="0" />
+    </linearGradient>
+
+  </defs>
+
+
+  <path d="M56 22 H200 Q234 22 234 56 V200 Q234 234 200 234 H56 Q22 234 22 200 V56 Q22 22 56 22 Z" fill="url(#crRequest-panel)" />
+
+
+  <g fill="none" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 18 H200 Q238 18 238 56 V128" stroke="url(#crRequest-chromeRedYellow)" />
+    <path d="M238 128 V200 Q238 238 200 238 H56 Q18 238 18 200 V128" stroke="url(#crRequest-chromeYellowGreen)" />
+    <path d="M18 128 V56 Q18 18 56 18" stroke="url(#crRequest-chromeGreenRed)" />
+  </g>
+
+
+  <g fill="none" stroke="#8AB4F8" stroke-width="2" stroke-linecap="round" opacity="0.28">
+    <path d="M43 90 H64 L76 102" />
+    <path d="M42 166 H64 L76 154" />
+    <path d="M180 80 H198 L211 67" />
+    <path d="M180 176 H198 L211 189" />
+  </g>
+  <g fill="#8AB4F8" opacity="0.7">
+    <circle cx="43" cy="90" r="3" />
+    <circle cx="42" cy="166" r="3" />
+    <circle cx="211" cy="67" r="3" />
+    <circle cx="211" cy="189" r="3" />
+  </g>
+
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M84 180 V76 H129 C157 76 174 90 174 112 C174 136 156 148 129 148 H84 M132 148 L176 180" stroke="#0B57D0" stroke-width="23" opacity="0.32" />
+    <path d="M84 180 V76 H129 C157 76 174 90 174 112 C174 136 156 148 129 148 H84 M132 148 L176 180" stroke="url(#crRequest-blueR)" stroke-width="17" />
+    <path d="M91 174 V83 H129 C150 83 166 93 166 112" stroke="url(#crRequest-blueEdge)" stroke-width="3" opacity="0.9" />
+  </g>
+
+
+  <path d="M184 119 H205 M198 112 L205 119 L198 126" fill="none" stroke="#8AB4F8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity="0.62" />
+</svg>
+<text x="900.0" y="2174" class="family">crRequest</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 512 512" width="76" height="76" x="232.0" y="2209">
+  <defs>
+
+    <filter id="crFiles-drop-shadow" x="-10%" y="-10%" width="125%" height="125%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="18" result="body-blur" />
+      <feOffset in="body-blur" dx="0" dy="16" result="body-offset" />
+      <feFlood flood-color="#000000" flood-opacity="0.22" result="body-color" />
+      <feComposite in="body-color" in2="body-offset" operator="in" result="body-shadow" />
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="edge-blur" />
+      <feOffset in="edge-blur" dx="0" dy="4" result="edge-offset" />
+      <feFlood flood-color="#000000" flood-opacity="0.12" result="edge-color" />
+      <feComposite in="edge-color" in2="edge-offset" operator="in" result="edge-shadow" />
+      <feMerge>
+        <feMergeNode in="body-shadow" />
+        <feMergeNode in="edge-shadow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+
+    <filter id="crFiles-handle-shadow" x="-20%" y="-20%" width="140%" height="160%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="handle-blur" />
+      <feOffset in="handle-blur" dx="0" dy="5" result="handle-offset" />
+      <feFlood flood-color="#000000" flood-opacity="0.28" result="handle-color" />
+      <feComposite in="handle-color" in2="handle-offset" operator="in" result="handle-shadow" />
+      <feMerge>
+        <feMergeNode in="handle-shadow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+
+    <linearGradient id="crFiles-body-frame-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="70%" stop-color="#E8EAED" />
+      <stop offset="100%" stop-color="#D2D6DC" />
+    </linearGradient>
+
+
+    <linearGradient id="crFiles-inner-bezel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BCC1C8" />
+      <stop offset="100%" stop-color="#E5E8EC" />
+    </linearGradient>
+
+
+    <linearGradient id="crFiles-chrome-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F24B4B" />
+      <stop offset="100%" stop-color="#D93025" />
+    </linearGradient>
+
+
+    <linearGradient id="crFiles-chrome-green" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#34A853" />
+      <stop offset="100%" stop-color="#188038" />
+    </linearGradient>
+
+
+    <linearGradient id="crFiles-chrome-yellow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBBC04" />
+      <stop offset="100%" stop-color="#F29900" />
+    </linearGradient>
+
+
+    <linearGradient id="crFiles-handle-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="40%" stop-color="#E8EAED" />
+      <stop offset="100%" stop-color="#BCC1CA" />
+    </linearGradient>
+
+
+    <linearGradient id="crFiles-highlight-line" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.1" />
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.1" />
+    </linearGradient>
+
+
+    <linearGradient id="crFiles-drawer-crevice" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#000000" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.0" />
+    </linearGradient>
+
+
+    <g id="crFiles-handle">
+      <path d="M 0,16                 C 0,7.16 7.16,0 16,0                 L 80,0                 C 88.84,0 96,7.16 96,16                 L 96,26                 C 96,27.1 95.1,28 94,28                 L 82,28                 C 80.9,28 80,27.1 80,26                 L 80,18                 C 80,14.7 77.3,12 74,12                 L 22,12                 C 18.7,12 16,14.7 16,18                 L 16,26                 C 16,27.1 15.1,28 14,28                 L 2,28                 C 0.9,28 0,27.1 0,26                 Z" fill="url(#crFiles-handle-grad)" filter="url(#crFiles-handle-shadow)" />
+
+      <path d="M 2,16 C 2,8.2 8.2,2 16,2 L 80,2 C 87.8,2 94,8.2 94,16" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.8" />
+    </g>
+  </defs>
+
+
+  <rect x="76" y="32" width="360" height="438" rx="46" ry="46" fill="url(#crFiles-body-frame-grad)" filter="url(#crFiles-drop-shadow)" />
+
+
+  <rect x="88" y="44" width="336" height="414" rx="36" ry="36" fill="url(#crFiles-inner-bezel)" />
+
+
+  <g clip-path="url(#crFiles-drawers-clip)">
+    <clipPath id="crFiles-drawers-clip">
+      <rect x="92" y="48" width="328" height="406" rx="32" ry="32" />
+    </clipPath>
+
+
+    <g id="crFiles-drawer-top">
+      <rect x="92" y="48" width="328" height="134" fill="url(#crFiles-chrome-red)" />
+
+      <rect x="92" y="48" width="328" height="3" fill="url(#crFiles-highlight-line)" />
+
+      <use xlink:href="#crFiles-handle" x="208" y="98" />
+
+      <rect x="92" y="179" width="328" height="3" fill="#B31412" opacity="0.6" />
+    </g>
+
+
+    <g id="crFiles-drawer-middle">
+      <rect x="92" y="182" width="328" height="136" fill="url(#crFiles-chrome-green)" />
+
+      <rect x="92" y="182" width="328" height="8" fill="url(#crFiles-drawer-crevice)" />
+      <rect x="92" y="183" width="328" height="2" fill="url(#crFiles-highlight-line)" />
+
+      <use xlink:href="#crFiles-handle" x="208" y="234" />
+
+      <rect x="92" y="315" width="328" height="3" fill="#0D652D" opacity="0.6" />
+    </g>
+
+
+    <g id="crFiles-drawer-bottom">
+      <rect x="92" y="318" width="328" height="136" fill="url(#crFiles-chrome-yellow)" />
+
+      <rect x="92" y="318" width="328" height="8" fill="url(#crFiles-drawer-crevice)" />
+      <rect x="92" y="319" width="328" height="2" fill="url(#crFiles-highlight-line)" />
+
+      <use xlink:href="#crFiles-handle" x="208" y="370" />
+    </g>
+  </g>
+
+
+  <rect x="77.5" y="33.5" width="357" height="435" rx="44.5" ry="44.5" fill="none" stroke="#FFFFFF" stroke-width="2.5" opacity="0.6" />
+</svg>
+<text x="270.0" y="2311" class="family">crFiles</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 512 512" role="img" aria-labelledby="crPhotos-title crPhotos-desc" x="412.0" y="2209">
+  <title id="crPhotos-title">crPhotos logo</title>
+  <desc id="crPhotos-desc">A four-blade camera aperture using Chrome colors, separated by rotationally symmetric cubic Bezier curves.</desc>
+
+  <defs>
+    <clipPath id="crPhotos-lens-clip">
+      <circle cx="256" cy="256" r="213" />
+    </clipPath>
+    <linearGradient id="crPhotos-red" x1="110" y1="95" x2="305" y2="230" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F45B52" />
+      <stop offset="1" stop-color="#EA4335" />
+    </linearGradient>
+    <linearGradient id="crPhotos-yellow" x1="411" y1="101" x2="297" y2="286" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD866" />
+      <stop offset="1" stop-color="#FBBC04" />
+    </linearGradient>
+    <linearGradient id="crPhotos-green" x1="410" y1="401" x2="216" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18B96B" />
+      <stop offset="1" stop-color="#0F9D58" />
+    </linearGradient>
+    <linearGradient id="crPhotos-blue" x1="86" y1="385" x2="220" y2="220" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5F92E8" />
+      <stop offset="1" stop-color="#4285F4" />
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#crPhotos-lens-clip)">
+    <g transform="translate(256 256) scale(1.054455) translate(-256 -256)">
+
+    <path d="M78 161 A202 202 0 0 1 351 78 C325 150 256 132 256 186.86 L255.49 190.78 L252.13 201.48 L244.14 216.32 L231.56 231.56 L216.32 244.14 L201.48 252.13 L190.78 255.49 L186.86 256 C132 256 150 187 78 161 Z" fill="url(#crPhotos-red)" />
+    <path d="M351 78 A202 202 0 0 1 434 351 C362 325 380 256 325.14 256 L321.22 255.49 L310.52 252.13 L295.68 244.14 L280.44 231.56 L267.86 216.32 L259.87 201.48 L256.51 190.78 L256 186.86 C256 132 325 150 351 78 Z" fill="url(#crPhotos-yellow)" />
+    <path d="M434 351 A202 202 0 0 1 161 434 C187 362 256 380 256 325.14 L256.51 321.22 L259.87 310.52 L267.86 295.68 L280.44 280.44 L295.68 267.86 L310.52 259.87 L321.22 256.51 L325.14 256 C380 256 362 325 434 351 Z" fill="url(#crPhotos-green)" />
+    <path d="M161 434 A202 202 0 0 1 78 161 C150 187 132 256 186.86 256 L190.78 256.51 L201.48 259.87 L216.32 267.86 L231.56 280.44 L244.14 295.68 L252.13 310.52 L255.49 321.22 L256 325.14 C256 380 187 362 161 434 Z" fill="url(#crPhotos-blue)" />
+
+
+
+    <g fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="butt" stroke-linejoin="round">
+      <path d="M256 186.86 C256 132 325 150 351 78" />
+      <path d="M325.14 256 C380 256 362 325 434 351" />
+      <path d="M256 325.14 C256 380 187 362 161 434" />
+      <path d="M186.86 256 C132 256 150 187 78 161" />
+    </g>
+    </g>
+  </g>
+
+
+
+  <circle cx="256" cy="256" r="36" fill="#FFFFFF" />
+  <path d="M256.00 207.40 L256.05 208.10 L256.36 210.15 L257.19 213.41 L258.72 217.67 L261.09 222.66 L264.33 228.06 L268.41 233.55 L273.18 238.82 L278.45 243.59 L283.94 247.67 L289.34 250.91 L294.33 253.28 L298.59 254.81 L301.85 255.64 L303.90 255.95 L304.60 256.00 L303.90 256.05 L301.85 256.36 L298.59 257.19 L294.33 258.72 L289.34 261.09 L283.94 264.33 L278.45 268.41 L273.18 273.18 L268.41 278.45 L264.33 283.94 L261.09 289.34 L258.72 294.33 L257.19 298.59 L256.36 301.85 L256.05 303.90 L256.00 304.60 L255.95 303.90 L255.64 301.85 L254.81 298.59 L253.28 294.33 L250.91 289.34 L247.67 283.94 L243.59 278.45 L238.82 273.18 L233.55 268.41 L228.06 264.33 L222.66 261.09 L217.67 258.72 L213.41 257.19 L210.15 256.36 L208.10 256.05 L207.40 256.00 L208.10 255.95 L210.15 255.64 L213.41 254.81 L217.67 253.28 L222.66 250.91 L228.06 247.67 L233.55 243.59 L238.82 238.82 L243.59 233.55 L247.67 228.06 L250.91 222.66 L253.28 217.67 L254.81 213.41 L255.64 210.15 L255.95 208.10 Z" transform="translate(256 256) scale(1.5) translate(-256 -256)" fill="#FFFFFF" fill-rule="nonzero" stroke="#FFFFFF" stroke-width="7.73" stroke-linejoin="round" />
+
+
+  <path d="M105 156 A188 188 0 0 1 322 77" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" opacity="0.28" />
+</svg>
+<text x="450.0" y="2311" class="family">crPhotos</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 512 512" role="img" aria-labelledby="crPlayer-title crPlayer-desc" x="592.0" y="2209">
+<title id="crPlayer-title">Player icon</title>
+<desc id="crPlayer-desc">Three seamless curved regions with rich red, gold and blue gradients surround a white play triangle.</desc>
+<defs>
+<clipPath id="crPlayer-disc"><circle cx="256" cy="256" r="213" /></clipPath>
+<linearGradient id="crPlayer-red" x1="94" y1="105" x2="280" y2="344" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FF8970" /><stop offset="0.5" stop-color="#F24B42" /><stop offset="1" stop-color="#C9253C" /></linearGradient>
+<linearGradient id="crPlayer-yellow" x1="322" y1="79" x2="430" y2="389" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFE88B" /><stop offset="0.5" stop-color="#FFCA28" /><stop offset="1" stop-color="#F49B0B" /></linearGradient>
+<linearGradient id="crPlayer-blue" x1="135" y1="309" x2="339" y2="466" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#85B7FF" /><stop offset="0.5" stop-color="#4285F4" /><stop offset="1" stop-color="#2558C9" /></linearGradient>
+</defs>
+<g clip-path="url(#crPlayer-disc)">
+<circle cx="256" cy="256" r="213" fill="url(#crPlayer-blue)" />
+<path d="M356.000 256.000 C413.000 256.000 386.000 367.000 418.635 418.635 A230 230 0 0 1 33.837 315.528 C94.871 313.083 177.500 391.966 206.000 342.603 L256 256Z" fill="url(#crPlayer-blue)" />
+<path d="M206.000 342.603 C177.500 391.966 94.871 313.083 33.837 315.528 A230 230 0 0 1 315.528 33.837 C287.129 87.917 177.500 120.034 206.000 169.397 L256 256Z" fill="url(#crPlayer-red)" />
+<path d="M206.000 169.397 C177.500 120.034 287.129 87.917 315.528 33.837 A230 230 0 0 1 418.635 418.635 C386.000 367.000 413.000 256.000 356.000 256.000 L256 256Z" fill="url(#crPlayer-yellow)" />
+<g fill="none" stroke="#FFFFFF" stroke-width="11.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M356.000 256.000 L206.000 342.603 L206.000 169.397Z" fill="#FFFFFF" />
+</g>
+</g>
+</svg>
+<text x="630.0" y="2311" class="family">crPlayer</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="76" height="76" viewBox="0 0 512 512" role="img" aria-labelledby="crMarkdown-title crMarkdown-desc" x="772.0" y="2209">
+  <title id="crMarkdown-title">crMarkdown layered document</title>
+  <desc id="crMarkdown-desc">Red, green and gold sheets rise behind a silver page with a blue folded corner and a folded cobalt blue arrow beside the Markdown M.</desc>
+  <defs>
+    <linearGradient id="crMarkdown-red" x2=".1" y2="1">
+      <stop stop-color="#ff7468" /><stop offset="1" stop-color="#d73b32" />
+    </linearGradient>
+    <linearGradient id="crMarkdown-green" x2=".1" y2="1">
+      <stop stop-color="#62cd91" /><stop offset="1" stop-color="#249353" />
+    </linearGradient>
+    <linearGradient id="crMarkdown-gold" x2=".1" y2="1">
+      <stop stop-color="#ffda65" /><stop offset="1" stop-color="#efac17" />
+    </linearGradient>
+    <linearGradient id="crMarkdown-paper" x1=".22" y1="0" x2=".78" y2="1">
+      <stop stop-color="#ffffff" /><stop offset=".60" stop-color="#f2f5f9" /><stop offset="1" stop-color="#cbd6e4" />
+    </linearGradient>
+    <linearGradient id="crMarkdown-blue" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#245bc6" /><stop offset="1" stop-color="#68aaff" />
+    </linearGradient>
+    <linearGradient id="crMarkdown-arrow-body" x1=".2" y1="0" x2=".75" y2="1">
+      <stop stop-color="#639cf4" />
+      <stop offset=".28" stop-color="#487fe3" />
+      <stop offset=".55" stop-color="#3365cf" />
+      <stop offset="1" stop-color="#234698" />
+    </linearGradient>
+    <linearGradient id="crMarkdown-fold-highlight" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#6ba9fd" />
+      <stop offset=".42" stop-color="#90caff" />
+      <stop offset="1" stop-color="#518eef" />
+    </linearGradient>
+  </defs>
+  <g stroke-width="3">
+    <rect x="121" y="44" width="263" height="151" rx="25" fill="url(#crMarkdown-red)" stroke="#c33e36" />
+    <rect x="101" y="73" width="303" height="151" rx="26" fill="url(#crMarkdown-green)" stroke="#288a59" />
+    <rect x="81" y="103" width="343" height="151" rx="27" fill="url(#crMarkdown-gold)" stroke="#d69b29" />
+  </g>
+  <path d="M91 134 H356 L450 228 V433 Q450 466 417 466 H93 Q60 466 60 433 V166 Q60 134 91 134Z" fill="url(#crMarkdown-paper)" stroke="#9caabd" stroke-width="4" stroke-linejoin="round" />
+  <path d="M356 134 L450 228 H379 Q356 228 356 205Z" fill="url(#crMarkdown-blue)" />
+  <path d="M122 344 V234 H150 L186 277 L222 234 H250 V344 H219 V284 L186 322 L153 284 V344Z" fill="#1d344d" />
+  <g>
+    <path d="M302 247 L336 234 V289 L367 276 L319 345 L271 276 L302 289Z" fill="url(#crMarkdown-arrow-body)" />
+    <path d="M302 247 L319 241 V301 L302 289Z" fill="url(#crMarkdown-fold-highlight)" />
+    <path d="M271 276 L319 301 V345Z" fill="url(#crMarkdown-fold-highlight)" />
+    <path d="M319 301 L367 276 L319 345Z" fill="#152f79" opacity=".52" />
+  </g>
+  <path fill="url(#crMarkdown-blue)" d="M128 378 H240 a6 6 0 0 1 0 12 H128 a6 6 0 0 1 0 -12 Z            M263 378 H298 a6 6 0 0 1 0 12 H263 a6 6 0 0 1 0 -12 Z" />
+</svg>
+<text x="810.0" y="2311" class="family">crMarkdown</text>
+  <path d="M76 2342h25m-25 0v-25M1004 2342h-25m25 0v-25" fill="none" stroke="#4c798e"/>
+</svg>

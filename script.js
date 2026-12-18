@@ -1,6 +1,20 @@
 const languageButton = document.querySelector(".lang-switch");
 const translatable = document.querySelectorAll("[data-zh][data-en]");
 
+const siteHeader = document.querySelector(".site-header");
+
+function updateHeader() {
+  siteHeader.classList.toggle("is-scrolled", window.scrollY > 0);
+}
+
+updateHeader();
+window.addEventListener("scroll", updateHeader, { passive: true });
+
+document.querySelectorAll(".office-region").forEach((region) => {
+  region.addEventListener("pointerenter", () => region.classList.add("is-lit"));
+  region.addEventListener("pointerleave", () => region.classList.remove("is-lit"));
+});
+
 function getStoredLanguage() {
   try {
     const stored = localStorage.getItem("libcr-language");
